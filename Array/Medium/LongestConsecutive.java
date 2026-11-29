@@ -10,7 +10,7 @@ public class LongestConsecutive {
         
         // handle duplicates
         HashSet<Integer> set = new HashSet<>();
-
+        // add all elements to set
         for (int num : nums) {
             set.add(num);
         }
