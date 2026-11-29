@@ -7,7 +7,7 @@ public class LongConsecutive {
         int n = nums.length;
         // Edge case --[]
         if(n==0) return 0;
-
+        // sort Array
         Arrays.sort(nums);
 
         int longest = 1;
