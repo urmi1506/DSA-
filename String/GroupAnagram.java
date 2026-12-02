@@ -4,21 +4,23 @@ import java.util.*;
 
 public class GroupAnagram {
     public static List<List<String>> groupAnagrams(String[] strs) {
-        // map --> sorted version of string + their anagrams string
-        Map<String ,List<String>> map = new HashMap<>();
-
-        for(String s : strs){
-            // convert to charArray
-            char[] charArray = s.toCharArray();
-            Arrays.sort(charArray);
-
-            // convert back to string
-            String sSorted = new String(charArray);
-
-            map.putIfAbsent(sSorted ,new ArrayList<>());
+        // HashMap
+        HashMap<String,List<String>> map = new HashMap<>();
+        // Traverse str
+        for(String s :strs){
+            // convert str to charArr
+            char[] charArr = s.toCharArray();
+            // sort
+            Arrays.sort(charArr);
+            // convert charArr to str
+            String sSorted = new String(charArr);
+            // check key exist or not
+            map.putIfAbsent(sSorted,new ArrayList<>());
+            // add original str to its grp
             map.get(sSorted).add(s);
-        }  
-    return new ArrayList<>(map.values());   
+        }
+    // return all val from hashMap
+    return new ArrayList<>(map.values());
     }
     public static void main(String[] args) {
         String[] strs = {"eat","tea","tan","ate","nat","bat"};
