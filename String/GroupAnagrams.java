@@ -5,24 +5,27 @@ import java.util.*;
 
 public class GroupAnagrams {
     public static List<List<String>> groupAnagrams(String[] strs) {
-        // map --> sorted version of string + their anagrams string
-        Map<String ,List<String>> map = new HashMap<>();
-
-        for(String s : strs){
-            // check freq
+         // HashMap
+        HashMap<String,List<String>> map = new HashMap<>();
+    
+        // Traverse currstr --convert str to chararr
+        for(String s :strs){
+            // create freq arr
             int[] freq = new int[26];
-            // convert to char
-            for(char c : s.toCharArray()){
-                freq[c - 'a']++;
+            // traverse char of currstr
+            for(char c:s.toCharArray()){
+                // increase cnt
+                freq[c-'a']++;
             }
-        
-            // convert back to string
-            String key = Arrays.toString(freq);
-
-            map.putIfAbsent(key ,new ArrayList<>());
-            map.get(key).add(s);
-        }  
-    return new ArrayList<>(map.values());   
+            // convert charArr to str
+            String sSorted = Arrays.toString(freq);
+            // check key exist or not
+            map.putIfAbsent(sSorted,new ArrayList<>());
+            // add original str to its grp
+            map.get(sSorted).add(s);
+        }
+    // return all val from hashMap
+    return new ArrayList<>(map.values());
     }
     public static void main(String[] args) {
         String[] strs = {"eat","tea","tan","ate","nat","bat"};
