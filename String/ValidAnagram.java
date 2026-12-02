@@ -8,13 +8,13 @@ public class ValidAnagram {
         if(s.length() != t.length()) 
            return false;
 
-        // sort string
+        // covert to char array and sort
         char[] sSort = s.toCharArray();
         char[] tSort = t.toCharArray();
         Arrays.sort(sSort);
         Arrays.sort(tSort);
 
-        // compare
+        // compare --check anagram
         return Arrays.equals(sSort ,tSort);
     }
     public static void main(String[] args) {
