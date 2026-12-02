@@ -4,7 +4,6 @@ import java.util.HashMap;
 
 public class TwoSum2 {
     public static int[] twoSum(int[]nums ,int target){
-
         int ans[] = new int[2];
         ans[0] =ans[1] = -1;
 
