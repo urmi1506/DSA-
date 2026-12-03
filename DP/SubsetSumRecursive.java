@@ -13,20 +13,18 @@ public class SubsetSumRecursive {
         
         if(n == 0) return false;
         
-        if(arr[n-1] > sum){
-            // exclude
-            return subsetSumRec(arr ,n-1,sum);
+        if(arr[n-1] <= sum){
+            // include || exclude
+            return subsetSumRec(arr ,n-1,sum-arr[n-1]) ||
+                   subsetSumRec(arr,n-1,sum);
         }
-    // else --include || exclude
-    return subsetSumRec(arr ,n-1,sum-arr[n-1]) ||
-           subsetSumRec(arr,n-1,sum);
+    // else exclude
+    return subsetSumRec(arr,n-1,sum);
     }
     public static void main(String[] args) {
-        int arr[] = {3, 34, 4, 12, 5, 2};
+        int arr[] = {3, 34, 12, 5, 2};
         int sum = 9;
-        if (isSubsetSum(arr, sum) == true)
-            System.out.println("Found a subset with given sum");
-        else
-            System.out.println("No subset with given sum");
+        boolean result = isSubsetSum(arr, sum);
+        System.out.println(result);
     }
 }
