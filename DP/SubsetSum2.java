@@ -24,22 +24,21 @@ public class SubsetSum2 {
             return dp[n][sum] == 1;
         }
         // If last element is greater than sum, ignore it
-        if(arr[n-1] > sum) {
-            dp[n][sum] = subsetSumRec(arr, n-1, sum, dp) ? 1 : 0;
-        }
-        else {
+        if(arr[n-1] <= sum) {
             // Include or exclude
             dp[n][sum] = (subsetSumRec(arr, n-1, sum, dp) ||
                           subsetSumRec(arr, n-1, sum-arr[n-1], dp)) ? 1 : 0;
+        }
+        else {
+            //exclude
+            dp[n][sum] = subsetSumRec(arr, n-1, sum, dp) ? 1 : 0;
         }
     return dp[n][sum] == 1;
     }
     public static void main(String[] args) {
         int arr[] = {3, 34, 4, 12, 5, 2};
         int sum = 9;
-        if (isSubsetSum(arr, sum) == true)
-            System.out.println("Found a subset with given sum");
-        else
-            System.out.println("No subset with given sum");
+        boolean result = isSubsetSum(arr, sum);
+        System.out.println(result);
     }
 }
