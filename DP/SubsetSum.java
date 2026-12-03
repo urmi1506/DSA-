@@ -13,9 +13,11 @@ public class SubsetSum {
         for(int i=1; i<=n; i++){
             for(int j=1; j<=sum; j++){
                 if(arr[i-1] <= j){
+                    // include or exclude
                     dp[i][j] = dp[i-1][j -arr[i-1]] || dp[i-1][j];
                 }
                 else{
+                    // exclude
                     dp[i][j] = dp[i-1][j];
                 }
             }
