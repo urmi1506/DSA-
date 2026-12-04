@@ -24,7 +24,7 @@ public class Anagrams2 {
     public static void main(String[] args) {
         String s = "anagram", t = "nagaram" ;
 
-        boolean ans = isAnagrams(s, t);
-        System.out.println(ans);
+        boolean res = isAnagrams(s, t);
+        System.out.println(res);
     }
 }
