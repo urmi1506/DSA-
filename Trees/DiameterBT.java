@@ -17,8 +17,7 @@ public class DiameterBT {
     static int diameter = 0;
 
     public static int height(TreeNode root) {
-        if (root == null)
-            return 0;
+        if (root == null) return 0;
         
         // check children height
         int lh = height(root.left);
