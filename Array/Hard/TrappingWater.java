@@ -3,7 +3,6 @@ package Hard;
 public class TrappingWater {
      public static int trap(int[] height) {
         int n = height.length;
-
         int totalWater = 0;
 
         // Traverse the arr
@@ -34,6 +33,6 @@ public class TrappingWater {
     }
     public static void main(String[] args) {
         int[] height = {0,1,0,2,1,0,1,3,2,1,2,1};
-        System.out.println("Total water trapped: " + trap(height));
+        System.out.println(trap(height));
     }
 }
