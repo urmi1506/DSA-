@@ -2,10 +2,9 @@ package Medium;
 
 public class ContainerMostWater {
     public static int maxArea(int[] height) {
-        int n = height.length;
         // As start with max width
         int left =0;
-        int right =n-1;
+        int right = height.length-1;
         int maxWater = 0;
         
         // need both wall
