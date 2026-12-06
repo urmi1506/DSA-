@@ -22,9 +22,8 @@ class TreeNode {
 public class MaxHeight {
     public static int maxDepth(TreeNode root) {
         // Edge Case
-        if (root == null)
-            return 0;
-
+        if (root == null)return 0;
+        
         // check left height
         int lh = maxDepth(root.left);
         // check right height
