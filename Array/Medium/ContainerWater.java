@@ -3,7 +3,6 @@ package Medium;
 public class ContainerWater {
     public static int maxArea(int[] height) {
         int n = height.length;
-
         int maxWater = 0;
 
         // Traverse through each & every pair --> need both wall
