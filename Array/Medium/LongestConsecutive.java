@@ -29,7 +29,7 @@ public class LongestConsecutive {
                     currNum++;
                     currCnt++;
                 }
-
+                // update longest
                 longest = Math.max(longest, currCnt);
             }
         }
