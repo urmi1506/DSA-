@@ -20,6 +20,7 @@ public class LongConsecutive {
             // Find Consecurives
             else if(nums[i] == nums[i-1]+1){
                 currCnt ++;
+                // update longest
                 longest=Math.max(currCnt, longest);
 
             } 
