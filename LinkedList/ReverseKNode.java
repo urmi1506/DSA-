@@ -19,8 +19,7 @@ public class ReverseKNode{
         // check list is in range of k
         ListNode tail = head;
         for(int i=0; i<k; i++){
-            if(tail == null)
-               return head;
+            if(tail == null) return head;
 
             tail = tail.next;
         }
