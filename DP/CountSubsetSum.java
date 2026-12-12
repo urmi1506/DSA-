@@ -7,7 +7,7 @@ public class CountSubsetSum {
         
         int[][] dp = new int[n+1][target+1];
         
-        // base case
+        // base case --sum=0 always possible
         for(int i=0; i<=n; i++){
             dp[i][0] = 1;
         }
