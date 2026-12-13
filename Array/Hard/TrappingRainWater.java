@@ -10,9 +10,8 @@ public class TrappingRainWater {
         int totalWater = 0;
 
         while (left < right) {
-
+            // proceed smaller wall
             if (height[left] < height[right]) {
-                // Process left side
                 leftMax = Math.max(leftMax, height[left]);
                 totalWater += leftMax - height[left];
                 left++;
