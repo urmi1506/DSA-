@@ -8,7 +8,7 @@ public class ContainerWater {
         // Traverse through each & every pair --> need both wall
         for(int i=0; i<n; i++){
             for(int j=i+1; j<n; j++){
-                // cal dist bw two line
+                // cal maxdist bw two line
                 int width = j-i;
                 // cal minHeight -->Shorter wall limit water
                 int minHeight = Math.min(height[i],height[j]);
