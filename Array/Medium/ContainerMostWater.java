@@ -2,14 +2,13 @@ package Medium;
 
 public class ContainerMostWater {
     public static int maxArea(int[] height) {
-        // As start with max width
         int left =0;
         int right = height.length-1;
         int maxWater = 0;
         
         // need both wall
         while(left < right){
-                // cal dist bw two line
+                // cal maxdist bw two line
                 int width = right-left;
                 // cal minHeight -->Shorter wall limit water
                 int minHeight = Math.min(height[left],height[right]);
