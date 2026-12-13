@@ -4,7 +4,7 @@ public class TrappingRain {
      public static int trap(int[] height) {
         int n = height.length;
 
-        int totalWater = 0;
+           int totalWater = 0;
             // store left tallest wall & right wall
             int leftmax[] = new int[n];
             int rightmax[] = new int[n];
