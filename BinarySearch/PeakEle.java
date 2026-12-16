@@ -7,7 +7,7 @@ public class PeakEle{
         // 1.their is only 1 ele or 1st ele is peak
         if(n==1 || nums[0] > nums[1]) return 0;
         
-        // 2.last ele is peak
+        // 2.last ele is peak element
         if(nums[n-1] > nums[n-2]) return n-1;
 
         int low = 1;
