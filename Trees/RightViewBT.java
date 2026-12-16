@@ -3,23 +3,23 @@ package Trees;
 import java.util.ArrayList;
 import java.util.List;
 
-class Node {
+class ListNode {
         int data;
-        Node left, right;
+        ListNode left, right;
 
-        Node(int data) {
+        ListNode(int data) {
             this.data = data;
             left = right = null;
         }
     }
 public class RightViewBT {
-    public static List<Integer> rightSideView(Node root) {
+    public static List<Integer> rightSideView(ListNode root) {
         List<Integer> res =new ArrayList<>();
         rightView(root , res , 0);
         
     return res;        
     }
-    public static void rightView(Node curr , List<Integer> res , int currLevel){
+    public static void rightView(ListNode curr , List<Integer> res , int currLevel){
         if(curr == null) return;
         
         //Root -- right -- left
@@ -30,12 +30,12 @@ public class RightViewBT {
         rightView(curr.left , res , currLevel+1);
     }
     public static void main(String[] args) {
-        Node root = new Node(1);
-        root.left = new Node(2);
-        root.right = new Node(3);
-        root.right.right = new Node(4);
-        root.left.right = new Node(5);
-        root.right.right.right = new Node(6);
+        ListNode root = new ListNode(1);
+        root.left = new ListNode(2);
+        root.right = new ListNode(3);
+        root.right.right = new ListNode(4);
+        root.left.right = new ListNode(5);
+        root.right.right.right = new ListNode(6);
 
         System.out.println(rightSideView(root));
     }
