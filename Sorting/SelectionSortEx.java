@@ -9,7 +9,7 @@ public class SelectionSortEx {
                 System.out.println(arr[i]);
             }
         }
-    // Method to find the index of the minimum element in the array
+    // Method to find index of the minimum element in the array
        static int select(int arr[], int i) {
             int min = i;
             for (int j = i + 1; j < arr.length; j++) {
