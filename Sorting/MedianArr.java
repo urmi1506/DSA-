@@ -17,12 +17,12 @@ public class MedianArr {
         int[] merged = merged(nums1, nums2);
         int n = merged.length;
 
-        // If total elements are odd, return the middle element
+        // odd, return middle element
         if (n % 2 != 0) {
             return merged[n / 2];
         }
 
-        // If total elements are even, return average of middle two elements
+        // even, return average of middle two elements
         return (merged[n / 2 - 1] + merged[n / 2]) / 2.0;
     }
 
