@@ -42,7 +42,7 @@ public class MergeSort {
         mergeSort(nums, 0, n - 1);
 
         for (int num : nums) {
-            System.out.print(num + " ");
+            System.out.print(num);
         }
     }
 }
