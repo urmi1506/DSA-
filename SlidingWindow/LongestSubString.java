@@ -17,7 +17,7 @@ public class LongestSubString {
                 freq[s.charAt(left)]--;
                 left++;
             }
-            // update len
+            // update len ,compare with window size -->right-left+1
             maxLen = Math.max(maxLen , right-left+1);
         }
     return maxLen;
