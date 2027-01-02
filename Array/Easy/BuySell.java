@@ -12,6 +12,7 @@ public class BuySell {
         
         for(int i=1; i<n; i++){
             if(prices[i]<buy) buy=prices[i];
+            // sell ---> profit = sell - buy
             profit=Math.max(profit,prices[i]-buy);
         }
         return profit;
